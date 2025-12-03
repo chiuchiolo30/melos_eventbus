@@ -1,0 +1,12 @@
+name: melos_event
+publish_to: none
+environment:
+  sdk: ^3.10.1
+workspace:
+  - packages/domain
+  - features/login
+dev_dependencies:
+  melos: ^7.3.0
+melos:
+  # All of the content of your previous melos.yaml file
+  # (Except for the packages and name)
