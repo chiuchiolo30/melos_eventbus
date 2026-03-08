@@ -4,7 +4,10 @@ environment:
   sdk: ^3.10.1
 workspace:
   - packages/domain
+  - packages/design_system
   - features/login
+  - apps/menu_app
+  - apps/inventory_app
 dev_dependencies:
   melos: ^7.3.0
 melos:

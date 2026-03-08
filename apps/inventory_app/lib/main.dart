@@ -1,11 +1,15 @@
 import 'dart:async';
 
+import 'package:design_system/utils/app_config.dart';
+import 'package:design_system/utils/app_theme.dart';
 import 'package:domain/domain.dart';
 
 import 'package:flutter/material.dart';
 import 'package:login/login.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await DSAppConfig.init();
   runApp(const MyApp());
 }
 
@@ -127,10 +131,9 @@ class _MyAppState extends State<MyApp> {
     return MaterialApp(
       navigatorKey: _navigatorKey,
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: LoginPage(),
+      darkTheme: AppTheme.dark,
+      theme: AppTheme.light,
+      home: const LoginPage(),
     );
   }
 }

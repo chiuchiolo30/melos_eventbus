@@ -1,0 +1,27 @@
+name: design_system
+description: Design Anatomy 
+version: 0.1.0 
+publish_to: none
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+resolution: workspace
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.17
+  package_info_plus: ^8.1.3
+
+dev_dependencies:
+  bloc_test: ^10.0.0
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.4
+  very_good_analysis: ^6.0.0
+
+flutter:
+  assets:
+    - assets/logos/default.svg
+    - assets/logos/menu_app.svg
+    - assets/logos/inventory_app.svg
